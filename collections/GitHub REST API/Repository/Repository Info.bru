@@ -1,0 +1,18 @@
+meta {
+  name: Repository Info
+  type: http
+  seq: 2
+}
+
+get {
+  url: {{baseUrl}}/repos/usebruno/bruno-website
+  body: none
+  auth: none
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+}

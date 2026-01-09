@@ -1,0 +1,29 @@
+info:
+  name: Search Repos
+  type: http
+  seq: 1
+
+http:
+  method: GET
+  url: "{{baseUrl}}/search/repositories?q=brun&order=desc&per_page=15"
+  params:
+    - name: q
+      value: brun
+      type: query
+    - name: order
+      value: desc
+      type: query
+    - name: per_page
+      value: "10"
+      type: query
+
+runtime:
+  variables:
+    - name: baseUrl
+      value: https://api.github.com
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

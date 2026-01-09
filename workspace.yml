@@ -1,0 +1,22 @@
+opencollection: 1.0.0
+info:
+  name: "QA Team"
+  type: workspace
+
+collections:
+  - name: "Integration Testing"
+    path: "../../Demos/Integration Testing"
+  - name: "Check System Health"
+    path: "../../Demos/Check System Health"
+  - name: "Performance Testing"
+    path: "../../Demos/Performance Testing"
+  - name: "Mock Data Generation"
+    path: "../../Demos/Mock Data Generation"
+  - name: "Working with JSON - Testing and Access of Arrays and Objects copy"
+    path: "../../Working with JSON - Testing and Access of Arrays and Objects copy"
+
+specs:
+  - name: "test"
+    path: "apispec/test.yaml"
+
+docs: ''

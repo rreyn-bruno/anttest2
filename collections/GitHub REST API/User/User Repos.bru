@@ -1,0 +1,18 @@
+meta {
+  name: User Repos
+  type: http
+  seq: 2
+}
+
+get {
+  url: {{baseUrl}}/users/usebruno/repos
+  body: none
+  auth: none
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+}
