@@ -14,6 +14,10 @@ collections:
     path: "../../Demos/Mock Data Generation"
   - name: "Working with JSON - Testing and Access of Arrays and Objects copy"
     path: "../../Working with JSON - Testing and Access of Arrays and Objects copy"
+  - name: "📊 Google Sheets API"
+    path: "../../📊 Google Sheets API"
+  - name: "API Documentation #reference"
+    path: "/Users/rreyn/Desktop/API Documentation #reference"
 
 specs:
   - name: "test"
